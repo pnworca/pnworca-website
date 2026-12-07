@@ -785,5 +785,83 @@
   ],
   "photo": "/assets/img/photos/race-chicken-long.webp",
   "source": "pnworca.org race page, 2026"
+ },
+ {
+  "name": "Hood River/Gorge Outrigger Downwind Races",
+  "slug": "hood-river-gorge-outrigger-downwind-races",
+  "date": "2027-06-19",
+  "year": 2027,
+  "host": null,
+  "hostSlug": null,
+  "where": "Cascade Locks, OR",
+  "category": "Long Distance",
+  "categorySlug": "long-distance-race",
+  "summary": "Listed on the approved PNWORCA 2027 race calendar. Course, schedule and registration details will be added when the host shares them.",
+  "source": "PNWORCA Race Calendar 2027-Final.pdf"
+ },
+ {
+  "name": "Breast Cancer Survivor 15-Mile Voyage",
+  "slug": "montana-breast-cancer-survivor-voyage",
+  "date": "2027-07-07",
+  "year": 2027,
+  "host": null,
+  "hostSlug": null,
+  "where": "Flathead Lake, MT",
+  "category": "Long Distance",
+  "categorySlug": "long-distance-race",
+  "summary": "Listed on the approved PNWORCA 2027 race calendar. Course, schedule and registration details will be added when the host shares them.",
+  "source": "PNWORCA Race Calendar 2027-Final.pdf"
+ },
+ {
+  "name": "Montana Poker Paddle",
+  "slug": "montana-poker-paddle",
+  "date": "2027-07-08",
+  "year": 2027,
+  "host": null,
+  "hostSlug": null,
+  "where": "Flathead Lake, MT",
+  "category": "Long Distance",
+  "categorySlug": "long-distance-race",
+  "summary": "Listed on the approved PNWORCA 2027 race calendar. Course, schedule and registration details will be added when the host shares them.",
+  "source": "PNWORCA Race Calendar 2027-Final.pdf"
+ },
+ {
+  "name": "Montana ARE Sprints",
+  "slug": "montana-are-sprints",
+  "date": "2027-07-09",
+  "year": 2027,
+  "host": null,
+  "hostSlug": null,
+  "where": "Flathead Lake, MT",
+  "category": "Sprint",
+  "categorySlug": "sprint-race",
+  "summary": "Listed on the approved PNWORCA 2027 race calendar. Course, schedule and registration details will be added when the host shares them.",
+  "source": "PNWORCA Race Calendar 2027-Final.pdf"
+ },
+ {
+  "name": "Montana 25-Mile Iron Race and 30-Mile Voyage",
+  "slug": "montana-iron-race-and-voyage",
+  "date": "2027-07-10",
+  "year": 2027,
+  "host": null,
+  "hostSlug": null,
+  "where": "Flathead Lake, MT",
+  "category": "Long Distance",
+  "categorySlug": "long-distance-race",
+  "summary": "Listed on the approved PNWORCA 2027 race calendar. Course, schedule and registration details will be added when the host shares them.",
+  "source": "PNWORCA Race Calendar 2027-Final.pdf"
+ },
+ {
+  "name": "TEXWECH TAYEAWLH",
+  "slug": "texwech-tayeawlh",
+  "date": "2027-08-14",
+  "year": 2027,
+  "host": null,
+  "hostSlug": null,
+  "where": "Bellingham, WA",
+  "category": "Long Distance",
+  "categorySlug": "long-distance-race",
+  "summary": "Listed on the approved PNWORCA 2027 race calendar. Course, schedule and registration details will be added when the host shares them.",
+  "source": "PNWORCA Race Calendar 2027-Final.pdf"
  }
 ]

@@ -1,7 +1,7 @@
 {
  "season": 2027,
- "status": "draft",
- "source": "PNWORCA Race Calendar 2027 DRAFT.xlsx",
+ "status": "final",
+ "source": "PNWORCA Race Calendar 2027-Final.pdf",
  "dates": {
   "winter-series-race-1-hosted-by-wasabi": "2027-01-02",
   "winter-series-race-2-hosted-by-jericho-paddling-club": "2027-01-16",
@@ -18,8 +18,7 @@
   "silverlake-sprints": "2027-06-12",
   "rooster-rock-race": "2027-06-26",
   "gorge-race": "2027-07-10",
-  "gorge-downwind-champs": "2027-07-24",
-  "da-grind": "2027-08-07",
+  "da-grind": "2027-07-31",
   "pacific-northwest-challenge-hosted-by-sail-sand-point": "2027-08-28",
   "chicken-long-race-hosted-by-kikaha": "2027-10-16"
  }
