@@ -12,6 +12,98 @@
   ]
  },
  {
+  "slug": "andrew-wall",
+  "name": "Andrew Wall",
+  "role": "Vice President",
+  "club": "Wasabi Paddling Club",
+  "clubSlug": "wasabi-paddling-club",
+  "city": "",
+  "photo": "",
+  "bio": [
+   "I have been involved in the regional paddling community for years, paddling with Bridge City for a decade (including occasionally representing the club at PNWORCA board meetings) and, following a break from 2020 to 2025, currently paddling with Wasabi.",
+   "Alongside my time on the water, I bring extensive non-profit governance and operational leadership experience. I served on the board of Dragonsports USA for nine years, including three years as President. In that role, I helped oversee regional dragon boat operations, shared fleet and equipment logistics for Portland-area teams, and an annual festival hosting 1,000 to 1,400 participants. Combined with my professional background in enterprise organizational leadership, I am well-equipped to support the board's communication, coordination, and strategic goals."
+  ]
+ },
+ {
+  "slug": "julia-mielish",
+  "name": "Julia Mielish",
+  "role": "Secretary",
+  "club": "Kīkaha O Ke Kai",
+  "clubSlug": "kikaha-o-ke-kai",
+  "city": "Tacoma, Washington",
+  "photo": "",
+  "bio": [
+   "I was born and raised on a small island off the south of England and moved to California over 40 years ago. I’ve been in or on the water since a very young age and am most happy there. I first paddled an outrigger with Oceanside OCC and was hooked, so as we started our move to Washington, I purposely steered our searches to towns near the OCC clubs. I (and my husband) joined Kīkaha and have been overwhelmed by the friendliness and aloha from the club and the canoe community. In my daily life, I’m a librarian for a large university publisher and I work with libraries all over the world. I have developed a strong record of managing information, coordinating meetings and facilitating structured communication. Additionally, I’ve volunteered in my previous communities as a Boy Scout Troop Committee Chair and most recently in that most revered role, community HOA board member and president. I want to give back to the community and would like to bring my organizational skills and collaborative spirit to serving as secretary for PNWORCA."
+  ]
+ },
+ {
+  "slug": "sofia-zapata",
+  "name": "Sofia Zapata",
+  "role": "Treasurer",
+  "club": "Kīkaha O Ke Kai",
+  "clubSlug": "kikaha-o-ke-kai",
+  "city": "",
+  "photo": "",
+  "bio": [
+   "I'm running for Treasurer because I want to help PNWORCA keep its finances simple, accurate, and on time, so the Board and our member clubs can focus on paddling.",
+   "I've served as Treasurer of Kīkaha for 3 years. I kept the club's books and handled multiple annual budgets, state and city filings, and insurance coordination. I have also served as treasurer for race events and handled registration, fees and final accounting.",
+   "I'm an accountant, registered tax return preparer, and notary public. I run my own practice, Tumi Tax, in Tacoma, where bookkeeping and nonprofit and small-organization filings are part of my everyday work. I work in English and Spanish.",
+   "My commitments for 2027: keep the books current and reconciled to the bank each month; file the IRS e-Postcard and the Oregon Secretary of State reports on time; send dues statements early and give the Board clear, short financial updates; and leave an updated handoff for the next Treasurer."
+  ]
+ },
+ {
+  "slug": "cris-trimble",
+  "name": "Cris Trimble",
+  "role": "Race Chair",
+  "club": "Columbia River Outrigger Canoe Club",
+  "clubSlug": "columbia-river-outrigger-canoe-club",
+  "city": "Portland, Oregon",
+  "photo": "",
+  "bio": []
+ },
+ {
+  "slug": "aaron-tyerman",
+  "name": "Aaron Tyerman",
+  "role": "Sergeant at Arms",
+  "club": "",
+  "clubSlug": "",
+  "city": "",
+  "photo": "",
+  "bio": [
+   "I am honored to be nominated for the position of Sergeant-at-Arms for PNWORCA. Outrigger paddling has become a significant part of my life, and I welcome the opportunity to give back to a community that has given me so much.",
+   "My professional background as a fire service executive has provided me with extensive experience in leadership, organizational governance, safety, and bringing people together around common goals. I believe these experiences would allow me to make a meaningful contribution to PNWORCA and its member clubs.",
+   "I am committed to supporting a culture of respect, accountability, collaboration, and sportsmanship while preserving the traditions that make outrigger canoeing unique. I look forward to the opportunity to serve our paddling community and contribute to the continued growth and success of our sport throughout the Pacific Northwest."
+  ]
+ },
+ {
+  "slug": "corky-lai",
+  "name": "Corky Lai",
+  "role": "USAORCA Representative",
+  "club": "Wasabi Paddling Club",
+  "clubSlug": "wasabi-paddling-club",
+  "city": "",
+  "photo": "",
+  "bio": [
+   "My name is Corky Lai. I am a current and 26 year member of Wasabi PC and 3 year member of Pacific Outrigger Canoe Club. I have paddled outrigger for 25 years and have participated in four World Sprint Championships in V-1 and V-6, medaling in Hilo and Singapore. My intent is to race the World Distance in the Cook Islands in 2028.",
+   "USA ORCA is a young and growing association. The distance and sprint world championships are maturing and attracting more paddlers from more countries. The expense of hosting and attending the world events are steadily and steeply climbing. Maturity means change.",
+   "I'd like to keep open the lines of communication between the paddlers and IVF through participation in USAORCA. Some future decisions will be purely administrative but others will have a direct impact on the paddlers' performance or participation. For the latter issues, I'd like to foster dialogue between regional clubs and paddlers and USAORCA for IVF consideration. I'd like to help USAORCA unify mainland outrigger associations to compete internationally and grow the sport across the country for all from keiki to kupuna."
+  ]
+ }
+]
+[
+ {
+  "slug": "andy-michels",
+  "name": "Andy Michels",
+  "role": "President",
+  "club": "Kīkaha O Ke Kai",
+  "clubSlug": "kikaha-o-ke-kai",
+  "city": "Tacoma, Washington",
+  "photo": "",
+  "bio": [
+   "Andy was elected President for the 2023-24 term following four years as PNWORCA’s Treasurer. He is a twenty year member of Kīkaha in Tacoma where he served in several leadership roles. At Kīkaha he helped the club move to its home on the Foss Waterway. He currently coaches Keikis at the Gig Harbor Canoe and Kayak Racing Team."
+  ]
+ },
+ {
   "slug": "andrea-gierlich",
   "name": "Andrea Gierlich",
   "role": "Vice President",
