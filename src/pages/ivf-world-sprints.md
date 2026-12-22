@@ -3,8 +3,8 @@ title: "IVF World Sprints"
 description: "Information about the IVF World Elite & Club Sprints and how to qualify or participate as a PNWORCA member club."
 permalink: "/ivf-world-sprints/"
 layout: layouts/page.njk
-section: world-sprints
-order: 1
+section: resources
+order: 11
 ---
 ### 2022 IVF World Club Sprint (WCS) Championship at Dorney Lake in Windsor, England from August 7th through 16th.
 

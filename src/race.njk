@@ -15,6 +15,8 @@ permalink: "/events/{{ race.slug }}/"
 {% set isOver = race.date | ended %}
 {% set detailsYear = race.detailsYear or race.year %}
 {% set current = detailsYear == race.year %}
+{% set sl = race.seasonLinks or {} %}
+{% set regUrl = sl.register or (race.register if current else null) %}
 {% set hostClub = null %}{% for c in clubs %}{% if c.slug == race.hostSlug %}{% set hostClub = c %}{% endif %}{% endfor %}
 {% macro fact(label, value, sub) -%}
 <div style="padding: 18px 20px; border-left: 1px solid rgba(255,255,255,0.18)"><div style="font-size: 12px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FDB714">{{ label }}</div><div class="cond" style="font-size: 26px; line-height: 1; margin-top: 8px">{{ value }}</div>{% if sub %}<div style="font-size: 14px; color: #CCD5DB; margin-top: 4px">{{ sub }}</div>{% endif %}</div>
@@ -26,15 +28,17 @@ permalink: "/events/{{ race.slug }}/"
 {{ crumbnav(crumbs) }}
 <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
 {% if isOver %}<span style="background: #CCD5DB; color: #221D35; padding: 6px 14px; border-radius: 9999px; font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase">This race has ended</span>{% elif race.dateStatus == "draft" %}<span style="background: #FDB714; color: #221D35; padding: 6px 14px; border-radius: 9999px; font-size: 13px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase">Draft {{ race.year }} date</span>{% endif %}
-{% if race.host %}<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FDB714">Hosted by {{ race.host }}{% if hostClub and hostClub.city %} · {{ hostClub.city }}, {{ hostClub.stateAbbr }}{% endif %}</span>{% endif %}
+{% if race.host %}<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: #FDB714">Hosted by {{ race.host }}</span>{% endif %}
 </div>
 <div class="race-callout" style="align-self: flex-start; background: #F36D21; color: #221D35; padding: 6px 14px; border-radius: 9999px; font-size: 14px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase">{{ race.callout }}</div>
 <h1 class="cond page-h1" style="margin: 0; line-height: 0.88; max-width: 900px">{{ race.name }} <span style="color: #F36D21">{{ race.year }}</span></h1>
 {% if race.summary %}<p style="margin: 0; font-size: 21px; max-width: 700px">{{ race.summary }}</p>{% if not current %}<p style="margin: -10px 0 0; font-size: 14px; color: #CCD5DB">From the {{ detailsYear }} race. Check with the host for {{ race.year }} details.</p>{% endif %}{% endif %}
-{% if race.results or (race.register and not isOver and current) %}
+{% if race.results or (not isOver and (regUrl or sl.waiver or sl.flyer)) %}
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-{% if race.results %}<a href="{{ race.results }}" style="{{ PILL_O }}">See {% if not current %}{{ detailsYear }} {% endif %}results{{ arrow() }}</a>{% endif %}
-{% if race.register and not isOver and current %}<a href="{{ race.register }}" style="{{ PILL_O }}">Register{{ arrow() }}</a>{% endif %}
+{% if regUrl and not isOver %}<a href="{{ regUrl }}" style="{{ PILL_O }}">Register{{ arrow() }}</a>{% endif %}
+{% if sl.waiver and not isOver %}<a href="{{ sl.waiver }}" style="{{ PILL_O }}">Sign the waiver{{ arrow() }}</a>{% endif %}
+{% if sl.flyer and not isOver %}<a href="{{ sl.flyer }}" style="{{ PILL_W }}">{{ race.year }} race flyer{{ arrow() }}</a>{% endif %}
+{% if race.results %}<a href="{{ race.results }}" style="{{ PILL_W }}">See {% if not current %}{{ detailsYear }} {% endif %}results{{ arrow() }}</a>{% endif %}
 </div>
 {% endif %}
 <div class="facts" style="margin-top: 12px; background: rgba(30,36,39,0.7); border: 1px solid rgba(255,255,255,0.18); border-radius: 16px; overflow: hidden">
@@ -55,17 +59,27 @@ permalink: "/events/{{ race.slug }}/"
 <div style="display: flex; flex-direction: column; gap: 56px; min-width: 0">
 {% set steps = [] %}
 {% if not isOver %}
-{% if race.register and current %}{% set steps = (steps.push(["Register", race.steps.register if race.steps else "Register online before race day.", race.register, "Register online"]), steps) %}{% endif %}
-{% if site.waiverUrl %}{% set steps = (steps.push(["Sign the PNWORCA waiver", "Every racer signs the PNWORCA waiver before race day.", site.waiverUrl, "Sign the waiver"]), steps) %}{% endif %}
+{% if regUrl %}{% set steps = (steps.push(["Register", (race.steps.register if (race.steps and current) else "Register online before race day."), regUrl, "Register online"]), steps) %}{% endif %}
+{% if sl.waiver %}{% set steps = (steps.push(["Sign the waiver", "Every paddler signs the waiver for this race before race day, on a phone or computer. A parent or guardian signs for paddlers under 18. Smartwaiver then emails you a link to confirm your signature.", sl.waiver, "Sign the waiver"]), steps) %}{% elif sl.waiverNote %}{% set steps = (steps.push(["Waiver", sl.waiverNote, null, null]), steps) %}{% endif %}
+{% if sl.flyer %}{% set steps = (steps.push(["Read the " + race.year + " flyer", "The host's flyer has this year's fee, schedule and rules.", sl.flyer, "Open the flyer"]), steps) %}{% endif %}
 {% if race.steps and race.steps.checkin and current %}{% set steps = (steps.push(["Check in", race.steps.checkin, null, null]), steps) %}{% endif %}
 {% endif %}
 {% if steps.length %}
 <div style="display: flex; flex-direction: column; gap: 18px">
 {{ eyebrow("Before race day") }}
-<h2 class="cond" style="{{ H2 }}">{{ steps.length }} steps <span style="color: #283485">to the start line</span></h2>
+<h2 class="cond" style="{{ H2 }}">{{ steps.length }} step{% if steps.length != 1 %}s{% endif %} <span style="color: #283485">to the start line</span></h2>
 <ol class="steps" style="list-style: none; margin: 0; padding: 0">
 {% for s in steps %}<li style="border: 1px solid #E1E7EC; border-radius: 16px; padding: 20px; display: flex; flex-direction: column; gap: 10px"><div class="cond" style="font-size: 48px; line-height: 0.8; color: #E4661F">{{ loop.index }}</div><h3 class="cond" style="margin: 0; font-size: 24px; color: #1E2427">{{ s[0] }}</h3><p style="margin: 0; color: #4A4458">{{ s[1] }}</p>{% if s[2] %}<a href="{{ s[2] }}" style="{{ LINK }}">{{ s[3] }}</a>{% endif %}</li>
 {% endfor %}</ol>
+</div>
+{% endif %}
+{% if sl.notes and not isOver %}
+<div style="display: flex; flex-direction: column; gap: 18px">
+{{ eyebrow("From the " + race.year + " flyer") }}
+<h2 class="cond" style="{{ H2 }}">Know <span style="color: #283485">before you go</span></h2>
+<ul style="margin: 0; padding-left: 22px; font-size: 18px; display: flex; flex-direction: column; gap: 8px; max-width: 68ch">
+{% for n in sl.notes %}<li>{{ n }}</li>
+{% endfor %}</ul>
 </div>
 {% endif %}
 {% if race.courses %}

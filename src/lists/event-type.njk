@@ -14,10 +14,10 @@ eleventyComputed:
 ---
 {% from "macros.njk" import raceCard, arrow with context %}
 <nav class="section-nav" aria-label="Races by type"><ul>
-{% for t in raceTypes %}{% set n = 0 %}{% for r in raceCalendar %}{% if r.categorySlug == t.slug %}{% set n = n + 1 %}{% endif %}{% endfor %}<li><a href="/event-category/{{ t.slug }}/"{% if t.slug == rt.slug %} aria-current="page"{% endif %}>{{ t.name }} ({{ n }})</a></li>
-{% endfor %}<li><a href="/events/">All races ({{ raceCalendar.length }})</a></li>
+{% for t in raceTypes %}{% set n = 0 %}{% for r in raceCalendar %}{% if r.categorySlug == t.slug and r.year == raceDates.season %}{% set n = n + 1 %}{% endif %}{% endfor %}<li><a href="/event-category/{{ t.slug }}/"{% if t.slug == rt.slug %} aria-current="page"{% endif %}>{{ t.name }} ({{ n }})</a></li>
+{% endfor %}<li><a href="/events/">All races ({{ seasonRaces.length }})</a></li>
 </ul></nav>
 <div style="display: flex; flex-direction: column; gap: 14px">
-{% for r in raceCalendar %}{% if r.categorySlug == rt.slug %}{{ raceCard(r, summary=true) }}
+{% for r in raceCalendar %}{% if r.categorySlug == rt.slug and r.year == raceDates.season %}{{ raceCard(r, summary=true) }}
 {% endif %}{% endfor %}
 </div>

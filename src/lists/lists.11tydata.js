@@ -33,8 +33,8 @@ export default {
     schema: (d) => {
       if (d.listKind === "clubs") return listSchema(d, d.directory.states.flatMap((s) => s.areas.flatMap((a) => a.clubs.map((c) => c.href))));
       if (d.listKind === "state") return listSchema(d, d.st.areas.flatMap((a) => a.clubs.map((c) => c.href)));
-      if (d.listKind === "races") return listSchema(d, d.raceCalendar.map((r) => `/events/${r.slug}/`));
-      if (d.listKind === "type") return listSchema(d, d.raceCalendar.filter((r) => r.categorySlug === d.rt.slug).map((r) => `/events/${r.slug}/`));
+      if (d.listKind === "races") return listSchema(d, d.raceCalendar.filter((r) => r.year === d.raceDates.season).map((r) => `/events/${r.slug}/`));
+      if (d.listKind === "type") return listSchema(d, d.raceCalendar.filter((r) => r.categorySlug === d.rt.slug && r.year === d.raceDates.season).map((r) => `/events/${r.slug}/`));
       if (d.listKind === "results") return listSchema(d, d.raceCalendar.filter((r) => r.results).map((r) => `/events/${r.slug}/`));
       if (d.listKind === "contact") return { "@context": "https://schema.org", "@graph": [{ "@type": "ContactPage", "@id": `${d.site.url}/contact/#page`, name: d.metaTitle, url: `${d.site.url}/contact/` }, d.schemaLib.breadcrumbs(d.site, crumbs(d))] };
       return null;

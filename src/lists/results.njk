@@ -6,12 +6,12 @@ eyebrowText: Race Calendar
 intro: "Results as posted by each race host. Race hosts can send their results through the <a href='/contact/' style='color: #FDB714'>contact page</a>."
 description: "PNWORCA race results: Winter Series and summer race results from the hosts, plus earlier seasons."
 ---
-{% set seasons = [] %}{% for r in races %}{% if r.year not in seasons %}{% set seasons = (seasons.push(r.year), seasons) %}{% endif %}{% endfor %}
+{% set seasons = [] %}{% for r in races %}{% set ry = r.date | truncate(4, true, "") %}{% if (r.date | ended) and ry not in seasons %}{% set seasons = (seasons.push(ry), seasons) %}{% endif %}{% endfor %}
 {% for y in seasons | sort(true) %}
 <div style="display: flex; flex-direction: column; gap: 14px">
 <h2 class="cond" style="margin: 0; font-size: 40px; line-height: 1; color: #1E2427">{{ y }} season</h2>
 <ul style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #E1E7EC">
-{% for r in races | sort(false, false, "date") %}{% if r.year == y %}<li style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding: 14px 0; border-bottom: 1px solid #E1E7EC">
+{% for r in races | sort(false, false, "date") %}{% if (r.date | ended) and (r.date | truncate(4, true, "")) == y %}<li style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 20px; padding: 14px 0; border-bottom: 1px solid #E1E7EC">
 <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
 <span style="font-size: 13px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; color: #283485">{{ r.date | dayShort }}{% if r.series %} · {{ r.series }}{% endif %}</span>
 <a href="/events/{{ r.slug }}/" class="cond" style="font-size: 24px; line-height: 1.05; color: #1E2427; text-decoration: none">{{ r.name }}</a>

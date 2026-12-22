@@ -10,7 +10,9 @@ function crumbs(d) {
 export default {
   layout: "layouts/list.njk",
   eleventyComputed: {
-    metaTitle: (d) => `${d.title} | PNWORCA`,
+    title: (d) => (d.post ? d.post.title : d.title),
+    description: (d) => (d.post ? d.post.excerpt || d.post.title : d.description),
+    metaTitle: (d) => `${d.post ? d.post.title : d.title} | PNWORCA`,
     crumbs,
     schema: (d) => {
       const s = d.site;
@@ -18,7 +20,7 @@ export default {
       if (d.post) {
         const p = d.post;
         const a = { "@type": "NewsArticle", headline: p.title, datePublished: p.date, url: `${s.url}/${p.slug}/`, publisher: { "@id": `${s.url}/#org` }, author: { "@id": `${s.url}/#org` } };
-        if (p.image) a.image = p.image;
+        if (p.image) a.image = p.image.startsWith("/") ? s.url + p.image : p.image;
         if (p.excerpt) a.description = p.excerpt;
         graph.unshift(a);
       } else {

@@ -6,6 +6,8 @@
 <title>{{ metaTitle or title }}</title>
 <meta name="description" content="{{ description }}">
 <link rel="icon" href="/assets/img/pnworca-mark.svg" type="image/svg+xml">
+{% if noindex %}<meta name="robots" content="noindex">
+{% endif %}<meta name="google-site-verification" content="3uqg_dLwzIZkKBrMdE-pf2Cb3uaue915KyYrovcfd-Q">
 <link rel="canonical" href="{{ site.url }}{{ page.url }}">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="{{ site.shortName }}">

@@ -3,8 +3,8 @@ title: "Singapore"
 description: "Information about the IVF World Elite & Club Sprints and how to qualify or participate as a PNWORCA member club."
 permalink: "/singapore/"
 layout: layouts/page.njk
-section: world-sprints
-order: 0
+section: resources
+order: 10
 ---
 ## 2026 will see the IVF World Sprint Championships taking place in Asia for the first time!
 
