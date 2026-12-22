@@ -20,7 +20,7 @@ export default {
     },
     crumbs: (d) => crumbs(d.race),
     related: (d) => {
-      const others = d.raceCalendar.filter((r) => r.slug !== d.race.slug);
+      const others = d.raceCalendar.filter((r) => r.slug !== d.race.slug && r.year === d.raceDates.season);
       const same = others.filter((r) => r.categorySlug === d.race.categorySlug);
       return { sameType: same.length > 0, list: (same.length ? same : others).slice(0, 3) };
     },

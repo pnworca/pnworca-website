@@ -1,0 +1,24 @@
+{
+ "_note": "Links for the current season, by race slug: register (sign-up page), waiver (Smartwaiver signing link), waiverNote (when the host runs its own waiver), flyer (the host's race flyer) and notes (short facts from this year's flyer). Only used when season matches raceDates.json. Waiver links come from the webmaster once a host club's waiver is loaded in Smartwaiver.",
+ "season": 2027,
+ "races": {
+  "winter-series-race-1-hosted-by-wasabi": {
+   "register": "https://paddleguru.com/races/PNWORCAWinterSeriesRace1WasabiBridgeToBridge2027",
+   "waiver": "https://waiver.smartwaiver.com/e/upSXSvp5DCf1OjSZbTQsux/web/",
+   "flyer": "https://docs.google.com/document/d/1GCUVaqTWC6rna42_Jdng3BDKw_fZNvif/edit?usp=sharing",
+   "notes": [
+    "Fee: $40, including parking and a raffle ticket, plus a processing fee.",
+    "Every paddler pre-registers and signs the waiver, even on race day, and checks in on site. Each paddler in an OC2 or OC3 registers separately.",
+    "Oregon requires a Waterway Access Permit for every paddle craft from January 1, 2027. Buy it before race day and carry it.",
+    "Bring a Coast Guard approved Type I, II, III or V life jacket (PFD) and a whistle.",
+    "Check-in 9 AM, safety meeting 10:20 AM, short course start 11 AM, long course start 11:15 AM."
+   ]
+  },
+  "winter-series-race-2-hosted-by-jericho-paddling-club": {
+   "waiverNote": "Jericho Paddling Club runs its own waiver for this race. Check with the host."
+  },
+  "winter-series-race-3-hosted-by-mhcc": {
+   "waiver": "https://waiver.smartwaiver.com/e/14FxXR9M013I8TxSzaHnNa/web/"
+  }
+ }
+}

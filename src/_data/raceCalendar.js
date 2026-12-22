@@ -1,6 +1,7 @@
 // Race pages, club pages and the home page read this list.
 // Race details live in races.json. Season dates live in raceDates.json:
 // to update the calendar, edit a date there, or set "status" to "final".
+// Registration, waiver and flyer links for the season live in raceLinks.json.
 import { readFileSync } from "node:fs";
 
 const load = (name) => JSON.parse(readFileSync(new URL(`./${name}`, import.meta.url), "utf8"));
@@ -18,11 +19,14 @@ const callout = (r) => (r.series && r.series !== r.name ? r.series : TYPE_LABEL[
 export default function () {
   const races = load("races.json");
   const { season, status, dates = {} } = load("raceDates.json");
+  const links = load("raceLinks.json");
+  const seasonLinks = links.season === season ? links.races || {} : {};
   return races
     .map((r) => {
       const date = dates[r.slug];
       if (!date) return { ...r, callout: callout(r) };
-      return { ...r, callout: callout(r), detailsYear: r.year, date, year: season, dateStatus: status };
+      const sl = seasonLinks[r.slug];
+      return { ...r, callout: callout(r), detailsYear: r.year, date, year: season, dateStatus: status, ...(sl ? { seasonLinks: sl } : {}) };
     })
     .sort((a, b) => a.date.localeCompare(b.date));
 }

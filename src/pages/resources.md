@@ -74,3 +74,10 @@ Full-size PNG files (2292 by 834 pixels, transparent background):
 - [Orange](/assets/wp/PNWORCA_Lockup_Orange.png)
 - [Yellow](/assets/wp/PNWORCA_Lockup_Yellow.png)
 - [White](/assets/wp/PNWORCA_Lockup_White.png)
+
+## Older Resources
+
+Pages kept for reference from past seasons.
+
+- [Singapore](/singapore/): the 2026 IVF World Sprint Championships in Singapore.
+- [IVF World Sprints](/ivf-world-sprints/): the 2022 IVF World Club Sprint Championship at Dorney Lake, England.

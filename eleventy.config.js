@@ -41,6 +41,23 @@ export default function (eleventyConfig) {
   eleventyConfig.addFilter("imgW", (src) => (images[src] ? images[src].w : ""));
   eleventyConfig.addFilter("imgH", (src) => (images[src] ? images[src].h : ""));
 
+  eleventyConfig.addGlobalData("buildStamp", () => new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d+Z$/, "Z"));
+  // iCalendar text: escape backslash, semicolon, comma and newlines (RFC 5545).
+  eleventyConfig.addFilter("ics", (s) => String(s ?? "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"));
+  // Fold .ics lines longer than 75 octets.
+  eleventyConfig.addTransform("icsFold", function (content) {
+    if (!(this.page.outputPath || "").endsWith(".ics")) return content;
+    return content.split(/\r?\n/).map((line) => {
+      const out = [];
+      let cur = "";
+      for (const ch of line) {
+        if (Buffer.byteLength(cur + ch) > (out.length ? 74 : 75)) { out.push(cur); cur = ""; }
+        cur += ch;
+      }
+      out.push(cur);
+      return out.join("\r\n ");
+    }).join("\r\n");
+  });
   eleventyConfig.addFilter("jsonld", (obj) => JSON.stringify(obj).replace(/</g, "\\u003c"));
   eleventyConfig.addFilter("isoLocal", isoLocal);
   eleventyConfig.addFilter("dayShort", (d) => fmt(d, { weekday: "short", month: "short", day: "numeric" }));

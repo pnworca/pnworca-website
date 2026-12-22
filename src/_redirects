@@ -95,6 +95,35 @@
 /directory-category/tacoma/ /directory/ 301
 /directory-category/tri-cities/ /directory/ 301
 
+# Old addresses without the trailing slash, old feeds and sitemaps
+/huli-recovery-basics/ /outrigger-basics/huli-recovery-basics/ 301
+/huli-recovery-basics /outrigger-basics/huli-recovery-basics/ 301
+/sitemap_index.xml /sitemap.xml 301
+/news/feed/ /news/ 301
+/events/feed/ /events/ 301
+/comments/feed /news/ 301
+/people/andrea-gierlich /people/ 301
+/people/lauri-young /people/ 301
+/people/autumn-washington /people/ 301
+/people/sgt-at-arms /people/aaron-tyerman/ 301
+/events/molokai-hoe-world-championship /events/#beyond-the-pnw 301
+/events/na-wahine-o-ke-kai-world-championship /events/#beyond-the-pnw 301
+/events/pailolo-crossing-race /events/#beyond-the-pnw 301
+/events/queen-liliuokalani-race /events/#beyond-the-pnw 301
+/events/catalina-crossing /events/#beyond-the-pnw 301
+/events/na-pali-challenge-in-kauai /events/#beyond-the-pnw 301
+/events/70-48-race-in-tacoma /events/ 301
+/events/narrows-challenge /events/ 301
+/events/paddle-palooza-hosted-by-montana-canoe-club /events/ 301
+/events/2024-hilo-world-sprints-ivf-world-sprints-hilo-hawaii /events/ 301
+/events/kalama-cultural-festival-hosted-by-zamboanga /events/ 301
+/events/makukane-challenge-hosted-by-kai-pana /events/ 301
+/events/chicken-long-race-relay /events/ 301
+/events/makukane-challenge /events/ 301
+/directory-category/richland /directory/ 301
+/directory-category/salem /directory/ 301
+/event-category/relay-race /events/ 301
+
 # Archive and listing pages
 /message-board https://groups.google.com/a/pnworca.org/g/members 301
 /message-board/* https://groups.google.com/a/pnworca.org/g/members 301
@@ -107,3 +136,6 @@
 /directory-tag/* /directory/ 301
 /person-category/* /people/ 301
 /event-tag/* /events/ 301
+/event-location/* /events/ 301
+/author/* /news/ 301
+/*-sitemap.xml /sitemap.xml 301

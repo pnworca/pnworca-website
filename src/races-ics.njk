@@ -9,17 +9,20 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:PNWORCA Races
 X-WR-TIMEZONE:America/Los_Angeles
-{%- for r in raceCalendar %}
+{%- set stamp = buildStamp %}
+{%- for r in raceCalendar %}{% if r.year == raceDates.season %}
 BEGIN:VEVENT
 UID:{{ r.slug }}-{{ r.year }}@pnworca.org
-DTSTAMP:{{ r.date | replace("-", "") }}T000000Z
+DTSTAMP:{{ stamp }}
 DTSTART;VALUE=DATE:{{ r.date | replace("-", "") }}
-SUMMARY:{{ r.name }}{% if r.dateStatus == "draft" %} (draft date){% endif %}
+SUMMARY:{{ ((r.series + ": " if (r.series and r.series != r.name) else "") + r.name + (" (draft date)" if r.dateStatus == "draft" else "")) | ics | safe }}
 {%- if r.venue %}
-LOCATION:{{ r.venue.name | replace(",", "\\,") }}\, {{ r.venue.city }}\, {{ r.venue.region }}
+LOCATION:{{ (r.venue.name + ", " + r.venue.city + ", " + r.venue.region) | ics | safe }}
+{%- elif r.where %}
+LOCATION:{{ r.where | ics | safe }}
 {%- endif %}
 URL:{{ site.url }}/events/{{ r.slug }}/
-DESCRIPTION:{{ r.callout }}{% if r.host %}. Hosted by {{ r.host | replace(",", "\\,") }}{% endif %}. {{ site.url }}/events/{{ r.slug }}/
+DESCRIPTION:{{ (r.callout + (". Hosted by " + r.host if r.host else "") + ". " + site.url + "/events/" + r.slug + "/") | ics | safe }}
 END:VEVENT
-{%- endfor %}
+{%- endif %}{%- endfor %}
 END:VCALENDAR

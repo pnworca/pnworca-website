@@ -9,7 +9,7 @@ eleventyComputed:
 ---
 {% from "macros.njk" import raceCard, arrow with context %}
 <nav class="section-nav" aria-label="Races by type"><ul>
-{% for t in raceTypes %}{% set n = 0 %}{% for r in raceCalendar %}{% if r.categorySlug == t.slug %}{% set n = n + 1 %}{% endif %}{% endfor %}<li><a href="/event-category/{{ t.slug }}/">{{ t.name }} ({{ n }})</a></li>
+{% for t in raceTypes %}{% set n = 0 %}{% for r in raceCalendar %}{% if r.categorySlug == t.slug and r.year == raceDates.season %}{% set n = n + 1 %}{% endif %}{% endfor %}<li><a href="/event-category/{{ t.slug }}/">{{ t.name }} ({{ n }})</a></li>
 {% endfor %}</ul></nav>
 {% set month = "" %}
 <div style="display: flex; flex-direction: column; gap: 14px">
@@ -20,8 +20,8 @@ eleventyComputed:
 {% set earlier = [] %}{% for r in raceCalendar %}{% if r.year != raceDates.season %}{% set earlier = (earlier.push(r), earlier) %}{% endif %}{% endfor %}
 {% if earlier.length %}
 <div style="display: flex; flex-direction: column; gap: 14px">
-<h2 class="cond" style="margin: 0; font-size: 36px; line-height: 1; color: #1E2427">Not yet on the {{ raceDates.season }} calendar</h2>
-{% for r in earlier %}{{ raceCard(r, summary=true) }}
+<h2 class="cond" style="margin: 0; font-size: 36px; line-height: 1; color: #1E2427">Not on the {{ raceDates.season }} PNWORCA calendar</h2>
+{% for r in earlier %}<p style="margin: 0; font-size: 15px; color: #626A70">Last held {{ r.date | dayLong }}</p>{{ raceCard(r, summary=true) }}
 {% endfor %}
 </div>
 {% endif %}

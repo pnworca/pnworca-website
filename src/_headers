@@ -1,4 +1,12 @@
 # Keep the workers.dev preview and branch sites out of search results.
-# pnworca.org and www.pnworca.org get no header and can be indexed.
-https://*.webmaster2026.workers.dev/*
+# pnworca.org and www.pnworca.org get no noindex header and can be indexed.
+# Cloudflare allows one wildcard per rule, so the subdomain is a named placeholder.
+https://:project.webmaster2026.workers.dev/*
   X-Robots-Tag: noindex
+
+# Basic security headers on every page.
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  X-Frame-Options: SAMEORIGIN
