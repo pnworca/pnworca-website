@@ -1,0 +1,13 @@
+{# Race day weather. The page ships with the plain link below, which is what shows when the
+   script is off or the forecast can't load. weather.js replaces it with the forecast and
+   removes the whole block once race day is over. #}
+{% set wx = race.weather %}
+{% set inCanada = race.venue and race.venue.country == "CA" %}
+<section class="wx" id="weather" aria-labelledby="wx-title" data-lat="{{ wx.lat }}" data-lon="{{ wx.lon }}" data-date="{{ race.date }}" data-from="{{ wx.from }}" data-to="{{ wx.to }}" data-starts="{{ wx.starts | join(',') }}">
+{{ eyebrow("Weather at " + wx.place) }}
+<h2 class="cond" id="wx-title" style="{{ H2 }}">Race day <span style="color: #283485">wind and weather</span></h2>
+<div class="wx-body">
+<p class="wx-plain">{% if inCanada %}Check the forecast at <a href="https://weather.gc.ca/">Environment Canada</a>{% else %}Check the <a href="https://forecast.weather.gov/MapClick.php?lat={{ wx.lat }}&amp;lon={{ wx.lon }}">National Weather Service forecast for {{ wx.place }}</a>{% endif %}.</p>
+</div>
+</section>
+<script src="/assets/js/weather.js" defer></script>

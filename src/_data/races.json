@@ -4,6 +4,7 @@
   "slug": "winter-series-race-1-hosted-by-wasabi",
   "date": "2026-01-03",
   "year": 2026,
+  "detailsYear": 2027,
   "host": "Wasabi Paddling Club",
   "hostSlug": "wasabi-paddling-club",
   "where": "Portland, OR",
@@ -17,7 +18,8 @@
    "region": "OR",
    "postal": "97231"
   },
-  "cost": 35,
+  "cost": 40,
+  "costSub": "plus processing fee",
   "courses": [
    {
     "label": "Long course",
@@ -37,7 +39,7 @@
   "schedule": [
    [
     "9:00 AM",
-    "Registration and numbers"
+    "All paddlers check in and confirm or receive numbers"
    ],
    [
     "10:20 AM",
@@ -60,20 +62,21 @@
     "Soup, raffle and awards"
    ],
    [
-    "2:30 PM",
-    "Pack up"
+    "2:00 PM",
+    "Pack up, until 3 PM"
    ]
   ],
   "results": "https://paddleguru.com/races/PNWORCAWinterSeriesRace1WasabiBridgeToBridge2026/results",
   "series": "Winter Series #1",
   "photo": "/assets/img/photos/race-winter-1.webp",
-  "source": "pnworca.org race page, 2026"
+  "source": "Wasabi Paddling Club 2027 flyer"
  },
  {
   "name": "Jericho",
   "slug": "winter-series-race-2-hosted-by-jericho-paddling-club",
   "date": "2026-01-24",
   "year": 2026,
+  "detailsYear": 2027,
   "host": "Jericho Paddling Club",
   "hostSlug": null,
   "where": "Vancouver, BC",
@@ -87,6 +90,7 @@
    "country": "CA"
   },
   "cost": 25,
+  "costSub": "CDN or USD, $15 for 19 and under",
   "courses": [
    {
     "label": "Long course",
@@ -111,13 +115,14 @@
   ],
   "series": "Winter Series #2",
   "photo": "/assets/img/photos/race-winter-2.webp",
-  "source": "pnworca.org race page and Webscorer, 2026"
+  "source": "pnworca.org race page and Webscorer, 2027"
  },
  {
   "name": "Kalama Race",
   "slug": "winter-series-race-3-hosted-by-mhcc",
   "date": "2026-02-07",
   "year": 2026,
+  "detailsYear": 2027,
   "host": "Mountain Home",
   "hostSlug": "mountain-home-outrigger-canoe-club",
   "where": "Kalama, WA",
@@ -131,7 +136,8 @@
    "region": "WA",
    "postal": "98625"
   },
-  "cost": 30,
+  "cost": 35,
+  "costSub": "online, $40 on race day",
   "courses": [
    {
     "label": "Long course",
@@ -155,7 +161,7 @@
    ],
    [
     "10:15 AM",
-    "Safety meeting, all paddlers"
+    "Safety meeting, all paddlers, until 10:45"
    ],
    [
     "11:00 AM",
@@ -172,7 +178,7 @@
   ],
   "series": "Winter Series #3",
   "photo": "/assets/img/photos/race-winter-3.webp",
-  "source": "pnworca.org race page and host email (Kalama Race 2026), 2026"
+  "source": "Mountain Home Canoe Club 2027 flyer, updated December 28, 2026"
  },
  {
   "name": "BBOP Small Boat Race",
@@ -860,7 +866,7 @@
   "photo": "/assets/img/photos/race-paddle-palooza.webp"
  },
  {
-  "name": "Texwech Tayeawlh",
+  "name": "Texwech Tayeawlh: The Canoe Race to Eliza Island",
   "slug": "bellingham-bay-classic",
   "date": "2026-08-01",
   "year": 2026,
