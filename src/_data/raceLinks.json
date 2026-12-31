@@ -1,5 +1,5 @@
 {
- "_note": "Links for the current season, by race slug: register (sign-up page), waiver (Smartwaiver signing link), waiverNote (when the host runs its own waiver), flyer (the host's race flyer) and notes (short facts from this year's flyer). Only used when season matches raceDates.json. Waiver links come from the webmaster once a host club's waiver is loaded in Smartwaiver.",
+ "_note": "Links for the current season, by race slug: register (sign-up page), waiver (Smartwaiver signing link), waiverNote (when the host runs its own waiver), flyer (the host's race flyer), notes (short facts from this year's flyer or sign-up page), links (extra links shown under the notes) and tbd (what the host has not sent yet for this season). Only used when season matches raceDates.json. Waiver links come from the webmaster once a host club's waiver is loaded in Smartwaiver.",
  "season": 2027,
  "races": {
   "winter-series-race-1-hosted-by-wasabi": {
@@ -9,16 +9,62 @@
    "notes": [
     "Fee: $40, including parking and a raffle ticket, plus a processing fee.",
     "Every paddler pre-registers and signs the waiver, even on race day, and checks in on site. Each paddler in an OC2 or OC3 registers separately.",
-    "Oregon requires a Waterway Access Permit for every paddle craft from January 1, 2027. Buy it before race day and carry it.",
+    "Oregon requires a Waterway Access Permit for every paddle craft. Buy it before race day and carry it.",
     "Bring a Coast Guard approved Type I, II, III or V life jacket (PFD) and a whistle.",
-    "Check-in 9 AM, safety meeting 10:20 AM, short course start 11 AM, long course start 11:15 AM."
+    "Insurance is provided by PaddleSports Risk Management, LLC. The race follows PNWORCA race rules, regulations and safety procedures.",
+    "Directions from the north: I-5 South to exit 302B, I-405/US 30 W. Go 0.6 miles, then exit 3 for US 30 W toward St Helens. After 7.9 miles turn right on NW Marina Way. Fred's Marina is 0.8 miles on.",
+    "Directions from the south: I-5 North to exit 299B for I-405. Go 2.5 miles, then exit 3 for US 30 W toward St Helens. After 7.9 miles turn right on NW Marina Way. Fred's Marina is 0.8 miles on.",
+    "Lodging: Airbnb, VRBO or Portland hotels.",
+    "Contact: Jennifer Radtke, justme152@gmail.com."
+   ],
+   "links": [
+    { "label": "Oregon permit purchase options", "url": "https://www.oregon.gov/osmb/boater-info/pages/ais-faqs.aspx" }
    ]
   },
   "winter-series-race-2-hosted-by-jericho-paddling-club": {
-   "waiverNote": "Jericho Paddling Club runs its own waiver for this race. Check with the host."
+   "register": "https://www.webscorer.com/register?raceid=457624",
+   "waiverNote": "Jericho Paddling Club runs its own waiver for this race. Check with the host.",
+   "notes": [
+    "Fee: $25 CDN or USD, $15 for paddlers 19 and under, by PayPal or e-transfer.",
+    "Registration closes Wednesday, January 13 at 5 PM. All paddlers pre-register and check in on site. There is no onsite registration.",
+    "Wear a PFD and use a leash. Washrooms, showers and change areas are open to paddlers. A light lunch and coffee are provided. Parking is paid.",
+    "A CORA membership is required and must be bought in advance: $20 for a single day or $40 for the full year."
+   ],
+   "links": [
+    { "label": "CORA adult single day membership", "url": "https://www.canadianoutrigger.ca/store/CORA-Adult-Single-Day-Membership-2027-p264760436" },
+    { "label": "CORA adult full year membership", "url": "https://www.canadianoutrigger.ca/store/CORA-Adult-Annual-Membership-2027-p264759437" }
+   ]
   },
   "winter-series-race-3-hosted-by-mhcc": {
-   "waiver": "https://waiver.smartwaiver.com/e/14FxXR9M013I8TxSzaHnNa/web/"
+   "register": "https://forms.gle/Dz8SGzr8ek4Z5mNYA",
+   "waiver": "https://waiver.smartwaiver.com/e/14FxXR9M013I8TxSzaHnNa/web/",
+   "flyer": "/assets/flyers/kalama-race-2027-flyer.pdf",
+   "notes": [
+    "Fee: $35 if you pre-register online, $40 if you register onsite on race day. Includes racing, a bowl of chili and insurance coverage.",
+    "Pre-registration closes Friday, January 29 at 8 PM. Check-in and same-day registration run 8 to 9:45 AM on race day.",
+    "Pay by cash, check (made out to Mountain Home Canoe Club) or Zelle to treasurer@maunahale.org.",
+    "Wear a US Coast Guard approved PFD, carry a whistle and have a leash. High visibility clothing is recommended.",
+    "Safety boats will be on the course to assist but are not responsible for paddlers, boats or equipment.",
+    "Insurance is provided by PaddleSports Risk Management, LLC. The race follows PNWORCA race rules, regulations and safety procedures.",
+    "Directions: take Exit 27 on Interstate 5 in Washington and follow directions to the park. Parking lots and beach parking will be available.",
+    "Race directors: Darcy Williams and Joyce Garrard, MHCCKalama@gmail.com. Race day information goes on the MHCC Facebook page."
+   ]
+  },
+  "winter-series-race-4": {
+   "tbd": [
+    "registration"
+   ]
+  },
+  "na-poe-o-ke-kai-springs-green-lake-sprints-hosted-by-wakinikona": {
+   "tbd": [
+    "pre-registration form deadline"
+   ]
+  },
+  "chicken-long-race-hosted-by-kikaha": {
+   "tbd": [
+    "registration",
+    "waiver"
+   ]
   }
  }
 }

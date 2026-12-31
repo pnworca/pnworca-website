@@ -135,3 +135,57 @@ span.pulse{--ps:4.1}
 @media (max-width:640px){#cc-main .cm--bar .cm__texts{padding:12px 0 0!important}#cc-main .cm--bar .cm__desc{font-size:14px;line-height:1.4;padding-bottom:0!important}#cc-main .cm--bar .cm__btns{padding-top:10px!important;padding-bottom:12px!important;border-top:0!important}#cc-main .cm--bar .cm__btn-group{flex-direction:row!important;gap:8px}#cc-main .cm--bar .cm__btn+.cm__btn{margin:0!important}#cc-main .cm--bar .cm__btn{flex:1!important;min-height:40px;padding:8px 12px}}
 
 html.show--consent{scroll-padding-bottom:140px}.prose a,.news-body a{overflow-wrap:anywhere}
+
+
+/* race day weather: phone first, then wider */
+.wx{display:flex;flex-direction:column;gap:18px;scroll-margin-top:16px}
+.wx p,.wx ul,.wx ol{margin:0;padding:0;list-style:none}
+.wx-body{display:flex;flex-direction:column;gap:20px}
+.wx[data-state="loading"] .wx-body{min-height:420px}
+.wx svg{flex:none;width:22px;height:22px}
+.wx-plain{font-size:18px;max-width:60ch}
+.wx-race{background:#221D35;color:#FFFFFF;border-radius:16px;padding:20px 16px 16px}
+.wx-when{font-size:16px;font-weight:700;color:#FDB714}
+.wx-sum{display:grid;gap:14px;margin-top:12px}
+.wx .wx-big{font-size:56px;line-height:.9}
+.wx-big span{font-size:28px}
+.wx .wx-note{display:flex;align-items:center;gap:8px;margin-top:8px;font-size:17px;line-height:1.3;color:#CCD5DB}
+.wx-note svg{color:#FFFFFF}
+.wx-hours{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:4px}
+.wx ol.wx-hours{margin-top:22px;padding-top:18px;border-top:1px solid rgba(255,255,255,.18)}
+.wx-hours li>span:last-child{display:flex;flex-direction:column;align-items:center;gap:5px}
+.wx-bar{position:relative;width:100%;max-width:38px;height:104px}
+.wx-bar i,.wx-bar b{position:absolute;left:0;right:0;bottom:0;border-radius:4px 4px 0 0}
+.wx-bar i,.wx-key i{background:#5A5571}
+.wx-bar b,.wx-key b{background:#F36D21}
+.wx-hours strong{font-size:24px;line-height:1}
+.wx-temp{font-size:14px;line-height:1.2;color:#CCD5DB}
+.wx-hour{font-size:13px;line-height:1.2;white-space:nowrap;color:#CCD5DB}
+.is-start .wx-hour,.wx-start{color:#FDB714;font-weight:700}
+.wx-start{font-size:13px;line-height:1}
+.wx .wx-key{display:flex;gap:18px;margin-top:14px;font-size:14px;color:#CCD5DB}
+.wx-key span{display:inline-flex;white-space:nowrap;align-items:center;gap:7px}
+.wx-key b,.wx-key i{flex:none;width:12px;height:12px;border-radius:3px}
+.wx-sub{margin:4px 0 -8px;font-size:24px;line-height:1;color:#1E2427}
+.wx-days li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:12px 0;border-top:1px solid #E1E7EC}
+.wx-days li:last-child{border-bottom:1px solid #E1E7EC}
+.wx-day{font-size:22px;line-height:1.1;color:#1E2427}
+.wx-sky,.wx-w{display:flex;align-items:center;gap:8px;font-size:16px;line-height:1.3}
+.wx-days svg{color:#283485}
+.wx-t{order:1;justify-self:end;font-size:20px;font-weight:700}
+.wx-w{order:3;justify-self:end;white-space:nowrap;gap:0}
+.wx-w svg{margin-right:8px}
+.wx-sky{order:2}
+.wx-days small{font-size:15px;font-weight:400;color:#626A70}
+.wx .wx-credit{font-size:14px;color:#626A70}
+@container pg (min-width: 701px){
+.wx-race{padding:24px}
+.wx-sum{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.wx .wx-big{font-size:64px}
+.wx-bar{height:120px;max-width:56px}
+.wx-hours{gap:10px}
+.wx-hour{font-size:14px}
+.wx-days li{grid-template-columns:140px minmax(0,1fr) 90px 200px}
+.wx-t,.wx-w,.wx-sky{order:0}
+.wx-w{justify-self:start}
+}

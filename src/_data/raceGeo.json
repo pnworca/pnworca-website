@@ -1,0 +1,29 @@
+{
+ "_note": "Where each race page asks for its forecast, by race slug: latitude, longitude and the place name shown above the forecast. Points marked approx were placed from the venue's street address or town, not surveyed. A race with no entry here shows no weather block.",
+ "races": {
+  "winter-series-race-1-hosted-by-wasabi": { "lat": 45.6189, "lon": -122.8049, "place": "Fred's Marina" },
+  "winter-series-race-2-hosted-by-jericho-paddling-club": { "lat": 49.2757, "lon": -123.2011, "place": "Jericho Sailing Centre" },
+  "winter-series-race-3-hosted-by-mhcc": { "lat": 46.0082, "lon": -122.8427, "place": "Rasmussen Park, Kalama" },
+  "winter-series-race-4": { "lat": 48.72, "lon": -122.515, "place": "Marine Park, Bellingham", "approx": true },
+  "winter-series-race-5": { "lat": 49.2758, "lon": -123.1394, "place": "Burrard Civic Marina" },
+  "winter-series-race-6-hosted-by-kai-ikaika": { "lat": 45.473, "lon": -122.662, "place": "Oaks Park, Portland", "approx": true },
+  "winter-series-race-7": { "lat": 47.6815, "lon": -122.2566, "place": "Magnuson Park" },
+  "rusty-iron-hosted-by-pacific-outrigger-canoe-club": { "lat": 45.6865, "lon": -122.7655, "place": "Frenchman's Bar Park" },
+  "race-around-the-island-hosted-by-crocc": { "lat": 45.5606, "lon": -122.4428, "place": "Chinook Landing" },
+  "manu-k-baker-regatta-spanaway-lake-hosted-by-kikaha-o-ke-kai": { "lat": 47.1172, "lon": -122.4405, "place": "Spanaway Lake Park" },
+  "na-poe-o-ke-kai-springs-green-lake-sprints-hosted-by-wakinikona": { "lat": 47.6802, "lon": -122.3285, "place": "Green Lake Park" },
+  "silverdale-sprints": { "lat": 47.6448, "lon": -122.6927, "place": "Silverdale Waterfront Park" },
+  "silverlake-sprints": { "lat": 47.8947, "lon": -122.2139, "place": "Thornton Sullivan Park" },
+  "hood-river-gorge-outrigger-downwind-races": { "lat": 45.669, "lon": -121.897, "place": "Cascade Locks", "approx": true },
+  "rooster-rock-race": { "lat": 45.5469, "lon": -122.2368, "place": "Rooster Rock State Park" },
+  "gorge-race": { "lat": 45.6919, "lon": -121.8905, "place": "Skamania County Fairgrounds" },
+  "montana-breast-cancer-survivor-voyage": { "lat": 47.69, "lon": -114.16, "place": "Flathead Lake at Polson", "approx": true },
+  "montana-poker-paddle": { "lat": 47.69, "lon": -114.16, "place": "Flathead Lake at Polson", "approx": true },
+  "montana-are-sprints": { "lat": 47.69, "lon": -114.16, "place": "Flathead Lake at Polson", "approx": true },
+  "montana-iron-race-and-voyage": { "lat": 47.69, "lon": -114.16, "place": "Flathead Lake at Polson", "approx": true },
+  "da-grind": { "lat": 47.5805, "lon": -122.4093, "place": "Alki Beach" },
+  "bellingham-bay-classic": { "lat": 48.73, "lon": -122.67, "place": "Gooseberry Point, Bellingham", "approx": true },
+  "pacific-northwest-challenge-hosted-by-sail-sand-point": { "lat": 47.6815, "lon": -122.2566, "place": "Magnuson Park" },
+  "chicken-long-race-hosted-by-kikaha": { "lat": 47.276, "lon": -122.4652, "place": "Jack Hyde Park" }
+ }
+}
